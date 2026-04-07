@@ -1,0 +1,32 @@
+# Secrets — never commit API keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE / OS / local tool settings
+.idea/
+.vscode/
+**/.claude/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Project caches & generated runs (regeneratable; remove these lines if you want outputs in git)
+Development/data/research_cache.json
+Development/results/

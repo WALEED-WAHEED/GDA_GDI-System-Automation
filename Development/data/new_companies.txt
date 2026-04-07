@@ -1,0 +1,4 @@
+# GDA — Batch research test companies
+# Format: Company Name, website_url  (website is optional)
+WaterBee, https://waterbee.com
+Hortau, https://hortau.com
